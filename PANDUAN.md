@@ -1,4 +1,4 @@
-# Panduan RS02: Variabel, Tipe Data, dan Fungsi
+# Panduan RS03: Ownership
 
 Buka folder proyek kabar-kelas dari episode sebelumnya, salin isi `src/main.rs` dari cabang ini,
 lalu jalankan:
